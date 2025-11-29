@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust Travels - Explore the World</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <nav role="navigation" aria-label="Main navigation">
+            <a href="#" class="logo">
+                <div class="logo-icon">✈️</div>
+                <span>Wanderlust</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation" title="Menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#how">How It Works</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#inquiry">Inquiry</a></li>
+            </ul>
+            <div class="nav-cta">
+                <button class="btn btn-secondary">Sign In</button>
+                <button class="btn btn-primary">Book Now</button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Explore the World with Wanderlust</h1>
+                    <p>Your adventure starts here. Discover breathtaking destinations, curated tours, and unforgettable experiences.</p>
+                    <div class="hero-cta">
+                        <a href="#packages" class="btn btn-primary btn-lg">Start Your Journey</a>
+                        <a href="#contact" class="btn btn-secondary btn-lg">Contact Us</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Tropical beach">
+                </div>
+            </div>
+        </section>
+
+        <!-- POPULAR DESTINATIONS -->
+        <section class="destinations-section" id="destinations">
+            <div class="destinations-container">
+                <h2 class="section-title">Popular Destinations</h2>
+                <p class="section-subtitle">Explore the world's most loved travel spots</p>
+                <div class="destinations-grid">
+                    <div class="destination-card">
+                        <div class="destination-image bg-maldives"></div>
+                        <div class="destination-info"><h3 class="destination-name">Maldives</h3><p class="destination-meta">Crystal clear waters and white sandy beaches.</p></div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="destination-image bg-paris"></div>
+                        <div class="destination-info"><h3 class="destination-name">Paris</h3><p class="destination-meta">The city of lights and romance awaits you.</p></div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="destination-image bg-bali"></div>
+                        <div class="destination-info"><h3 class="destination-name">Bali</h3><p class="destination-meta">Experience the magic of tropical paradise.</p></div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="destination-image bg-newyork"></div>
+                        <div class="destination-info"><h3 class="destination-name">New York</h3><p class="destination-meta">The city that never sleeps.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PACKAGES -->
+        <section class="packages-section" id="packages">
+            <h2 class="section-title">Tour Packages</h2>
+            <p class="section-subtitle">Handpicked packages for unforgettable journeys</p>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-image bg-package-maldives"></div>
+                    <div class="package-content">
+                        <h3 class="package-destination">Maldives Escape</h3>
+                        <p class="package-description">Luxury resort, snorkeling, island hopping</p>
+                        <span class="package-price">$1,499</span>
+                        <div class="package-duration">7 Days / 6 Nights</div>
+                        <div class="package-footer"><a class="btn btn-primary" href="#">Book Now</a></div>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <div class="package-image bg-package-paris"></div>
+                    <div class="package-content">
+                        <h3 class="package-destination">Paris Discovery</h3>
+                        <p class="package-description">Eiffel Tower, Louvre, Seine cruise</p>
+                        <span class="package-price">$1,199</span>
+                        <div class="package-duration">5 Days / 4 Nights</div>
+                        <div class="package-footer"><a class="btn btn-primary" href="#">Book Now</a></div>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <div class="package-image bg-package-bali"></div>
+                    <div class="package-content">
+                        <h3 class="package-destination">Bali Adventure</h3>
+                        <p class="package-description">Temples, rice terraces, beaches</p>
+                        <span class="package-price">$999</span>
+                        <div class="package-duration">6 Days / 5 Nights</div>
+                        <div class="package-footer"><a class="btn btn-primary" href="#">Book Now</a></div>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <div class="package-image bg-package-newyork"></div>
+                    <div class="package-content">
+                        <h3 class="package-destination">New York Explorer</h3>
+                        <p class="package-description">Statue of Liberty, Broadway, museums</p>
+                        <span class="package-price">$1,299</span>
+                        <div class="package-duration">5 Days / 4 Nights</div>
+                        <div class="package-footer"><a class="btn btn-primary" href="#">Book Now</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="how-section" id="how">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Plan, book, and enjoy — it's that simple</p>
+            <div class="how-steps">
+                <div class="how-step"><div class="step-icon">1</div><h4>Choose Destination</h4><p class="section-subtitle">Browse our curated list of destinations and pick your dream trip.</p></div>
+                <div class="how-step"><div class="step-icon">2</div><h4>Book Your Tour</h4><p class="section-subtitle">Reserve your spot easily with our secure online booking system.</p></div>
+                <div class="how-step"><div class="step-icon">3</div><h4>Enjoy & Explore</h4><p class="section-subtitle">Pack your bags and get ready for an unforgettable adventure!</p></div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="reviews-section" id="testimonials">
+            <div class="reviews-container">
+                <h2 class="section-title">Traveler Testimonials</h2>
+                <p class="section-subtitle">Real stories from our happy travelers</p>
+                <div class="reviews-grid">
+                    <div class="review-card"><div class="review-stars">⭐⭐⭐⭐⭐</div><p class="review-text">"Wanderlust made my honeymoon in Maldives absolutely magical. Everything was perfectly organized!"</p><div class="review-author"><div class="author-avatar"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Emily"/></div><span>Emily R.</span></div></div>
+                    <div class="review-card"><div class="review-stars">⭐⭐⭐⭐⭐</div><p class="review-text">"The Paris tour was a dream come true. Highly recommend their services!"</p><div class="review-author"><div class="author-avatar"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="James"/></div><span>James T.</span></div></div>
+                    <div class="review-card"><div class="review-stars">⭐⭐⭐⭐⭐</div><p class="review-text">"Bali was breathtaking and the guides were so friendly. Will book again!"</p><div class="review-author"><div class="author-avatar"><img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Sophia"/></div><span>Sophia L.</span></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOG -->
+        <section class="blog-section" id="blog">
+            <h2 class="section-title">Travel Blog</h2>
+            <p class="section-subtitle">Tips, guides, and inspiration from our travel experts</p>
+            <div class="blog-grid">
+                <article class="blog-card"><div class="blog-image bg-blog-beaches"></div><div class="blog-body"><h3>Top 10 Beaches to Visit in 2024</h3><p>Discover the most stunning beaches around the globe.</p><a href="#" class="btn btn-secondary">Read More →</a></div></article>
+                <article class="blog-card"><div class="blog-image bg-blog-budget"></div><div class="blog-body"><h3>How to Travel on a Budget</h3><p>Tips and tricks to make the most of your adventures.</p><a href="#" class="btn btn-secondary">Read More →</a></div></article>
+                <article class="blog-card"><div class="blog-image bg-blog-foods"></div><div class="blog-body"><h3>Must-Try Foods Around the World</h3><p>Embark on a culinary journey and savor flavors from every continent.</p><a href="#" class="btn btn-secondary">Read More →</a></div></article>
+            </div>
+        </section>
+
+        <!-- SUBSCRIBE -->
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat"><h4 class="counter" data-target="20">0</h4><p>+ Cities Served</p></div>
+                <div class="stat"><h4 class="counter" data-target="5000">0</h4><p>+ Happy Travelers</p></div>
+                <div class="stat"><h4 class="counter" data-target="50">0</h4><p>+ Tour Packages</p></div>
+                <div class="stat"><h4 class="counter" data-target="10">0</h4><p>Years Experience</p></div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="inquiry-section" id="contact">
+            <div class="inquiry-container">
+                <h2 class="inquiry-title">Contact Us</h2>
+                <p class="inquiry-subtitle">Send us a message or find our office location.</p>
+                <form aria-label="Contact form">
+                    <div class="form-group"><label class="form-label">Full Name</label><input class="form-input" required></div>
+                    <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" required></div>
+                    <div class="form-group"><label class="form-label">Message</label><textarea class="form-textarea"></textarea></div>
+                    <button type="submit" class="form-submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer role="contentinfo">
+            <div class="footer-content">
+                <div class="footer-section"><h3>Wanderlust</h3><ul><li><a href="#">About Us</a></li><li><a href="#">Our Team</a></li><li><a href="#">Careers</a></li></ul></div>
+                <div class="footer-section"><h3>Destinations</h3><ul><li><a href="#">Maldives</a></li><li><a href="#">Paris</a></li><li><a href="#">Bali</a></li><li><a href="#">New York</a></li></ul></div>
+                <div class="footer-section"><h3>Support</h3><ul><li><a href="#">FAQs</a></li><li><a href="#">Contact</a></li><li><a href="#">Terms & Conditions</a></li></ul></div>
+                <div class="footer-section"><h3>Follow Us</h3><div class="social-links"><a href="#" class="social-icon">IG</a><a href="#" class="social-icon">FB</a><a href="#" class="social-icon">TW</a></div></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2025 Wanderlust Travel Agency. All rights reserved.</p></div>
+        </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const navToggle = document.querySelector('.nav-toggle');
+            const navLinks = document.querySelector('.nav-links');
+            if (navToggle && navLinks) {
+                navToggle.addEventListener('click', () => {
+                    navLinks.classList.toggle('open');
+                    const expanded = navLinks.classList.contains('open');
+                    navToggle.setAttribute('aria-expanded', expanded);
+                });
+            }
+
+            // Stats counters
+            const counters = document.querySelectorAll('.counter');
+            const speed = 200;
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = Math.ceil(target / speed);
+                    if (count < target) {
+                        counter.innerText = count + inc;
+                        setTimeout(updateCount, 20);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                const observer = new IntersectionObserver(entries => {
+                    if (entries[0].isIntersecting) {
+                        updateCount();
+                        observer.disconnect();
+                    }
+                }, { threshold: 0.3 });
+                observer.observe(counter);
+            });
+
+            // Inquiry form submit handler
+            const inquiryForm = document.querySelector('.inquiry-section form');
+            if (inquiryForm) {
+                inquiryForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('Thanks! Your inquiry has been received. We will contact you shortly.');
+                    inquiryForm.reset();
+                })
+            }
+        });
+    </script>
+</body>
+</html>
